@@ -1,5 +1,7 @@
 Fetch the details of a single jar.
 
+Returns a [Jar](./Jar)
+
 ## Example:
 ```Python
 import serverjars
