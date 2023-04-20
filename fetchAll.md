@@ -1,5 +1,7 @@
 Fetch details on the all the jars for a type
 
+Returns a list of [Jars](./Jar)
+
 ## Example:
 ```Python
 import serverjars
@@ -14,6 +16,3 @@ print(all)
 | -- | -- | -- |
 | category | string | The category of jars (spigot, bukkit, paper, etc..) |
 | max| integer | The maximum amount of results to respond with. (Default: 5)|
-
-## Returns
-Returns a list of [Jars](./Jar)
