@@ -1,0 +1,1 @@
+[sendRequest](./sendRequest) raises this exception when the request returns 404.
