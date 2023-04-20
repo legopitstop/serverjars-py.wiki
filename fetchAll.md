@@ -14,3 +14,6 @@ print(all)
 | -- | -- | -- |
 | category | string | The category of jars (spigot, bukkit, paper, etc..) |
 | max| integer | The maximum amount of results to respond with. (Default: 5)|
+
+## Returns
+Returns a list of [Jars](./Jar)
