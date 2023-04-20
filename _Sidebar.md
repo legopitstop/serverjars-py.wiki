@@ -1,0 +1,14 @@
+General Information
+- [Home](./Home)
+- [serverjars.com](https://serverjars.com)
+
+Methods
+- [downloadJar](./downloadJar)
+- [fetchLatest](./fetchLatest)
+- [fetchAll](./fetchAll)
+- [fetchTypes](./fetchTypes)
+- [fetchDetails](./fetchDetails)
+
+Classes
+- [Size](./Size)
+- [Jar](./Jar)
