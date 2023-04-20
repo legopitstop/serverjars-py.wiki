@@ -13,3 +13,6 @@ print(latest)
 | Parameter | Type | Description |
 | -- | -- | -- |
 | category | string | The category of jars (spigot, bukkit, paper, etc..) |
+
+## Returns
+Returns a [Jar](./Jar)
