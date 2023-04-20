@@ -1,5 +1,7 @@
 Fetch a list of the possible jar types.
 
+Returns a list of jar types
+
 ## Example:
 ```Python
 import serverjars
