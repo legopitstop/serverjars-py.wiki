@@ -12,3 +12,7 @@ Methods
 Classes
 - [Size](./Size)
 - [Jar](./Jar)
+
+Exceptions
+- [JarNotFoundError](./JarNotFoundError)
+- [InvalidRequest](./InvalidRequest)
