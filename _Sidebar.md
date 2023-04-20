@@ -8,6 +8,7 @@ Methods
 - [fetchAll](./fetchAll)
 - [fetchTypes](./fetchTypes)
 - [fetchDetails](./fetchDetails)
+- [sendRequest](./sendRequest)
 
 Classes
 - [Size](./Size)
