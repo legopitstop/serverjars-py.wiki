@@ -1,0 +1,1 @@
+Used in all other methods to fetch data from the [serverjars.com api](https://serverjars.com/documentation)
